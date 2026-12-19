@@ -1,3 +1,5 @@
+const ENTRY_TITLE = "Barito Courier - river seaplane sorties";
+console.log(ENTRY_TITLE);
 // Barito Courier entrypoint: hands in the river seaplane game under game/.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
